@@ -1349,10 +1349,9 @@
        To override, set window.ALGOQUEST_BACKEND_URL before this script runs.
   -->
   <script>
-    // Configurable backend URL: uses explicit override, or production API URL if not running on localhost
+    // Localhost backend URL (override window.ALGOQUEST_BACKEND_URL before this script if needed)
     if (!window.ALGOQUEST_BACKEND_URL) {
-      const isLocal = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
-      window.ALGOQUEST_BACKEND_URL = isLocal ? 'http://localhost:8000' : 'https://algoquest-fhuy.onrender.com';
+      window.ALGOQUEST_BACKEND_URL = 'http://localhost:8000';
     }
   </script>
 

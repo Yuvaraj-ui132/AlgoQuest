@@ -3,7 +3,7 @@
 > A full-stack, placement-focused DSA practice platform with in-browser code execution, asynchronous submission processing, real-time progress synchronization, and detailed performance analytics.
 
 [![CI](https://github.com/Yuvaraj-ui132/AlgoQuest/actions/workflows/ci.yml/badge.svg)](https://github.com/Yuvaraj-ui132/AlgoQuest/actions/workflows/ci.yml)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-algoquest--9aab0.web.app-e06847?style=flat-square)](https://algoquest-9aab0.web.app)
+[![Local Setup](https://img.shields.io/badge/Run-Localhost%20%2F%20Docker-009688?style=flat-square)](#-getting-started)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -20,7 +20,7 @@
 
 The platform is architected as a decoupled full-stack application: a lightweight Vanilla JS Single Page Application (SPA) on the frontend backed by a high-performance **FastAPI** backend that manages asynchronous submission queues, Judge0 remote execution, server-side hidden test verification, and per-user data isolation via Firebase ID tokens.
 
-> **Hosting Note**: The backend uses a free-tier deployment on Render and may take longer to respond after a period of inactivity while waking from standby.
+> **Running Locally**: AlgoQuest is configured to run on localhost (`http://localhost:5500` frontend + `http://localhost:8000` FastAPI backend) or via Docker Compose. See [Getting Started](#-getting-started) below.
 
 ---
 
@@ -140,8 +140,7 @@ AlgoQuest/
 │   ├── Dockerfile               # Production non-root container definition
 │   └── requirements.txt         # Production Python dependencies
 ├── docker-compose.yml           # Local dev environment with PostgreSQL 16
-├── firebase.json                # Firebase Hosting configuration
-├── render.yaml                  # Render deployment configuration
+├── firebase.json                # Firestore security rules configuration
 ├── LICENSE                      # MIT License
 └── README.md
 ```
@@ -238,5 +237,4 @@ This project is licensed under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Yuvaraj Murkunde**  
-- GitHub: [@Yuvaraj-ui132](https://github.com/Yuvaraj-ui132)  
-- Live demo: [algoquest-9aab0.web.app](https://algoquest-9aab0.web.app)
+- GitHub: [@Yuvaraj-ui132](https://github.com/Yuvaraj-ui132)

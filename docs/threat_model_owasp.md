@@ -75,7 +75,7 @@ This document provides a threat model and architectural security assessment for 
 
 - **Threat**: Cross-site request forgery, clickjacking, MIME sniffing, and insecure origin access.
 - **Controls & Enforcement**:
-  - **CORS Middleware**: Explicit origin whitelist (`settings.allowed_origins`) restricts API access to known frontend origins (`https://algoquest-9aab0.web.app`, `https://algoquest-9aab0.firebaseapp.com`, and local dev hosts).
+  - **CORS Middleware**: Explicit origin whitelist (`settings.allowed_origins`) restricts API access to known local frontend origins (`http://localhost:5500`, `http://127.0.0.1:5500`, and other configured local dev hosts).
   - **Defensive Headers (`SecurityHeadersMiddleware`)**:
     - `X-Content-Type-Options: nosniff` (blocks MIME confusion attacks).
     - `X-Frame-Options: DENY` (prevents framing and clickjacking).

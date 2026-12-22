@@ -328,18 +328,18 @@ def test_rate_limiting_triggers_429_before_execution():
 
 def test_cors_origin_headers_handling():
     """CORS origins in settings must be correctly reflected in headers."""
-    assert "https://algoquest-9aab0.web.app" in settings.allowed_origins
-    assert "https://algoquest-9aab0.firebaseapp.com" in settings.allowed_origins
+    assert "http://localhost:5500" in settings.allowed_origins
+    assert "http://127.0.0.1:5500" in settings.allowed_origins
 
     response = client.options(
         "/api/progress",
         headers={
-            "Origin": "https://algoquest-9aab0.web.app",
+            "Origin": "http://localhost:5500",
             "Access-Control-Request-Method": "GET",
         },
     )
     assert response.status_code == 200
-    assert response.headers.get("access-control-allow-origin") == "https://algoquest-9aab0.web.app"
+    assert response.headers.get("access-control-allow-origin") == "http://localhost:5500"
 
 
 # ── 7. Sensitive Endpoints Authentication Rejection (HTTP 401) ───────────────

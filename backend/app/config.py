@@ -90,16 +90,14 @@ class Settings(BaseSettings):
             "http://localhost:8080,"
             "http://127.0.0.1:5500,"
             "http://127.0.0.1:5501,"
-            "http://127.0.0.1:8080,"
-            "https://algoquest-9aab0.web.app,"
-            "https://algoquest-9aab0.firebaseapp.com"
+            "http://127.0.0.1:8080"
         ),
         validation_alias=AliasChoices("ALLOWED_ORIGINS_STR", "ALLOWED_ORIGINS"),
     )
     """
     Comma-separated list of allowed CORS origins.
     Override via ALLOWED_ORIGINS_STR or ALLOWED_ORIGINS env var.
-    Example: ALLOWED_ORIGINS=https://algoquest-9aab0.web.app,https://algoquest-9aab0.firebaseapp.com
+    Example: ALLOWED_ORIGINS=http://localhost:5500,http://127.0.0.1:5500
     """
 
     @property
